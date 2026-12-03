@@ -4,6 +4,8 @@
 const content = {
   profile: {
     name: "Reza Nasirian",
+    // Persian spelling, shown on the page so searches for it match this site.
+    name_fa: "رضا نصیریان",
     role: "AI Engineer",
     tagline:
       "I build LLM agents that let people talk to their data - and the data platforms underneath them.",

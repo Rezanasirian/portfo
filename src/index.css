@@ -604,6 +604,19 @@ p {
   letter-spacing: -0.03em;
 }
 
+/* Persian spelling of the name, part of the h1 so it carries heading weight
+   for Persian searches. DM Sans has no Persian glyphs, so it uses the system
+   font, kept small and muted so it reads as a secondary line. */
+.hero-name-fa {
+  display: block;
+  margin-top: var(--space-2);
+  font-family: Tahoma, "Segoe UI", system-ui, sans-serif;
+  font-size: clamp(1rem, 2.6vw, 1.35rem);
+  font-weight: 500;
+  letter-spacing: 0;
+  color: var(--text-muted);
+}
+
 .hero-role {
   margin-top: var(--space-4);
   font-size: clamp(1.1rem, 3vw, 1.6rem);

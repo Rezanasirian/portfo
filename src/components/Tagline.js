@@ -5,7 +5,7 @@ import { FaGithub } from "react-icons/fa6";
 import data from "../data/content";
 
 export default function Tagline() {
-  const { name, role, tagline, status, email, cv_link, socials, stats } =
+  const { name, name_fa, role, tagline, status, email, cv_link, socials, stats } =
     data.profile;
 
   /* No reveal animation here on purpose. The hero is above the fold, so
@@ -20,7 +20,14 @@ export default function Tagline() {
             {status}
           </p>
         )}
-        <h1>{name}</h1>
+        <h1>
+          {name}
+          {name_fa && (
+            <span className="hero-name-fa" lang="fa" dir="rtl">
+              {name_fa}
+            </span>
+          )}
+        </h1>
         <p className="hero-role">{role}</p>
 
         <p className="hero-tagline">{tagline}</p>
