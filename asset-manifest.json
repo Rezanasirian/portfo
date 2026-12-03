@@ -1,14 +1,14 @@
 {
   "files": {
-    "main.css": "/static/css/main.d695746b.css",
-    "main.js": "/static/js/main.56c1a9d1.js",
+    "main.css": "/static/css/main.8b6baf76.css",
+    "main.js": "/static/js/main.7db6988b.js",
     "static/media/About Section Image.webp": "/static/media/About Section Image.cb49ca10c5b99df88a13.webp",
     "static/media/project-cube.webp": "/static/media/project-cube.3dc7945fce54100c0616.webp",
     "static/media/project-tax.webp": "/static/media/project-tax.cd459fc016317df0aa4c.webp",
     "index.html": "/index.html"
   },
   "entrypoints": [
-    "static/css/main.d695746b.css",
-    "static/js/main.56c1a9d1.js"
+    "static/css/main.8b6baf76.css",
+    "static/js/main.7db6988b.js"
   ]
 }
